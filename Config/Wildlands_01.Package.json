@@ -1,0 +1,10 @@
+{
+    "maps": [
+        {
+            "name": "Wildlands_01",
+            "path": "/Game/Wildlands_01/Maps",
+            "use_carla_materials": false
+        }
+    ],
+    "props": []
+}
